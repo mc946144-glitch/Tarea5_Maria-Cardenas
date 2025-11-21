@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Examen</title>
+    <link rel="stylesheet" href="../statics/styles.css">
+</head>
+<body class="page-examen">
+    <header class="page-header">
+        <a href="../index.html" class="boton-home">🏠 Inicio</a>
+        <h1>📋 Formulario de Examen</h1>
+    <body class="page-examen">
+    </header>
+    <main class="form-container form-examen-style">
+        
+        <form id="formulario-examen">
+            <h2 class="form-title examen-title">EXAMEN DE INFORMÁTICA</h2>
+            
+            <div class="form-group identification-group">
+                <label for="studentFirstName">Nombre</label>
+                <input type="text" id="studentFirstName" name="studentFirstName" required>
+            </div>
+            
+            <div class="form-group identification-group">
+                <label for="studentLastName">Apellido</label>
+                <input type="text" id="studentLastName" name="studentLastName" required>
+            </div>
+
+            <div class="form-group identification-group">
+                <label for="studentEmail">Email</label>
+                <input type="email" id="studentEmail" name="studentEmail" required> 
+            </div>
+            <hr>
+            <div class="question-group">
+                <p class="question-text">1. ¿Cuál es el lenguaje de programación más usado?</p>
+                <div class="radio-options">
+                    <div class="radio-item"><input type="radio" id="p1_python" name="p1_respuesta" value="Python" required><label for="p1_python">A Python</label></div>
+                    <div class="radio-item"><input type="radio" id="p1_java" name="p1_respuesta" value="Java"><label for="p1_java">B Java</label></div>
+                    <div class="radio-item"><input type="radio" id="p1_cplus" name="p1_respuesta" value="C++"><label for="p1_cplus">C C++</label></div>
+                    <div class="radio-item"><input type="radio" id="p1_ruby" name="p1_respuesta" value="Ruby"><label for="p1_ruby">D Ruby</label></div>
+                </div>
+            </div>
+
+            <div class="question-group">
+                <p class="question-text">2. ¿El hardware es la parte física de un computador?</p>
+                <div class="radio-options">
+                    <div class="radio-item"><input type="radio" id="p2_v" name="p2_respuesta" value="Verdadero" required><label for="p2_v">Verdadero</label></div>
+                    <div class="radio-item"><input type="radio" id="p2_f" name="p2_respuesta" value="Falso"><label for="p2_f">Falso</label></div>
+                </div>
+            </div>
+
+            <div class="question-group">
+                <p class="question-text">3. ¿Qué es HTML?</p>
+                <input type="text" id="p3_respuesta" name="p3_respuesta" placeholder="Respuesta corta" required>
+            </div>
+
+            <div class="question-group">
+                <p class="question-text">4. ¿Qué significa CPU?</p>
+                <div class="radio-options">
+                    <div class="radio-item"><input type="radio" id="p4_central_unit" name="p4_respuesta" value="Central Process Unit" required><label for="p4_central_unit">Central Process Unit</label></div>
+                    <div class="radio-item"><input type="radio" id="p4_control_program" name="p4_respuesta" value="Control Program Unit"><label for="p4_control_program">Control Program Unit</label></div>
+                    <div class="radio-item"><input type="radio" id="p4_computer_processing" name="p4_respuesta" value="Computer Processing Unit"><label for="p4_computer_processing">Computer Processing Unit</label></div>
+                    <div class="radio-item"><input type="radio" id="p4_central_processing" name="p4_respuesta" value="Central Processing Unit"><label for="p4_central_processing">Central Processing Unit</label></div>
+                </div>
+            </div>
+
+            <div class="question-group">
+                <p class="question-text">5. ¿El sistema operativo es un software?</p>
+                <div class="radio-options">
+                    <div class="radio-item"><input type="radio" id="p5_v" name="p5_respuesta" value="Verdadero" required><label for="p5_v">Verdadero</label></div>
+                    <div class="radio-item"><input type="radio" id="p5_f" name="p5_respuesta" value="Falso"><label for="p5_f">Falso</label></div>
+                </div>
+            </div>
+
+            <button type="submit" class="submit-btn examen-submit-btn">ENVIAR</button>
+        </form>
+
+        <div id="mensaje-examen" class="mensaje-feedback"></div>
+    </main>
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="text/javascript">
+        (function(){
+            emailjs.init("otuNoO2UKU2T0jvTv"); 
+        })();
+    </script>
+    
+    <script src="../js/examen.js"></script>
+</body>
+</html>

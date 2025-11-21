@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscripción al Curso</title>
+    <link rel="stylesheet" href="../statics/styles.css">
+</head>
+<body class="page-inscripcion">
+    <header class="page-header">
+        <a href="../index.html" class="boton-home">🏠 Inicio</a>
+        <h1>✍️ Formulario de Inscripción</h1>
+    <body class="page-inscripcion">
+    </header>
+    <main class="form-container form-signup-style">
+        
+        <form id="formulario-inscripcion">
+            <h2 class="form-title">SIGN UP</h2>
+            
+            <div class="form-group">
+                <label for="firstName">First Name</label>
+                <input type="text" id="firstName" name="firstName" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="lastName">Last Name</label>
+                <input type="text" id="lastName" name="lastName" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            
+            <div class="form-group course-group">
+                <label>Course</label>
+                <div class="radio-options signup-grid">
+                    <div class="radio-item">
+                        <input type="radio" id="python" name="course" value="Python" required>
+                        <label for="python">Python</label>
+                    </div>
+                    <div class="radio-item">
+                        <input type="radio" id="java" name="course" value="Java">
+                        <label for="java">Java</label>
+                    </div>
+                    <div class="radio-item">
+                        <input type="radio" id="sql" name="course" value="SQL">
+                        <label for="sql">SQL</label>
+                    </div>
+                    <div class="radio-item">
+                        <input type="radio" id="css" name="course" value="CSS">
+                        <label for="css">CSS</label>
+                    </div>
+                </div>
+            </div>
+
+            <button type="submit" class="submit-btn signup-btn">SIGN UP</button>
+        </form>
+
+        <div id="mensaje-inscripcion" class="mensaje-feedback"></div>
+    </main>
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    
+    <script type="text/javascript">
+        (function(){
+            // Ya usas tu USER ID correcto
+            emailjs.init("otuNoO2UKU2T0jvTv"); 
+        })();
+    </script>
+    
+    <script src="../js/inscripcion.js"></script> 
+</body>
+</html>

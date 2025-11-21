@@ -1,0 +1,330 @@
+/* /statics/styles.css - Estilos Generales para Formularios */
+
+/* --- Variables y Reset --- */
+:root {
+    --color-principal: hsl(14, 84%, 54%); /* Azul Oscuro */
+    --color-secundario: #4e2c6f; /* Gris Azulado */
+    --color-acento: #e74c3c; /* Rojo Ladrillo (Para acción/resalte) */
+    --color-fondo-claro: #ecf0f1; /* Gris Claro */
+    --color-texto: #ecf1f1; 
+    --color-exito: #2ecc71; /* Verde */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* --- Estilo Base del BODY (Fondo de Pantalla Completa) --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--color-principal);
+    line-height: 1.6;
+    
+    /* 🛑 REGLAS CLAVE PARA EL FONDO COMPLETO */
+    margin: 0; 
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    
+    background-size: cover;          /* Asegura que la imagen cubra todo el body */
+    background-position: center;     /* Centra la imagen */
+    background-repeat: no-repeat;    /* 🛑 Evita la repetición */
+    background-attachment: fixed;    /* Mantiene la imagen fija al hacer scroll */
+}
+
+/* --- Definición de Imágenes de Fondo por Página --- */
+/* Estilo para la página de INSCRIPCIÓN */
+.page-inscripcion {
+    background-image: url('../statics/imagenes/logo_academia.png.jpg');
+    /* Fallback color si la imagen no carga: */
+    background-color: var(--color-fondo-claro); 
+}
+
+/* Estilo para la página de EXAMEN */
+.page-examen {
+    background-image: url('../statics/imagenes/logo_academia.jpg');
+    /* Fallback color si la imagen no carga: */
+    background-color: var(--color-fondo-claro); 
+}
+
+/* --- Estilos Generales de Header --- */
+.main-header {
+    background-color: var(--color-principal);
+    color: var(--color-texto);
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.page-header {
+    background-color: var(--color-secundario);
+    color: var(--color-texto);
+    padding: 15px 0;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+.header-logo {
+    max-height: 60px;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 2em;
+    margin: 0;
+}
+
+/* --- Contenedor Principal y Legibilidad --- */
+.main-content, .form-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    
+    /* 🛑 CLAVE PARA LA LEGIBILIDAD SOBRE EL FONDO */
+    background-color: rgba(255, 255, 255, 0.95); /* Fondo blanco semitransparente */
+    
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    animation: fadeIn 0.8s ease-out;
+}
+
+/* Estilos Específicos del Contenedor de Formulario */
+.form-container {
+    padding: 40px 30px;
+    border: 1px solid #ccc; 
+    max-width: 450px; 
+    margin: 40px auto;
+    background-color: #f7f7f7; /* Mantiene el color más claro para el formulario */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Sección de Bienvenida e Intro --- */
+.intro {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.mensaje-bienvenida-container {
+    margin: 20px 0;
+    padding: 15px;
+    background-color: var(--color-fondo-claro);
+    border: 1px solid #bdc3c7;
+    border-left: 5px solid var(--color-acento);
+    border-radius: 5px;
+    animation: slideInDown 0.5s ease-out;
+}
+
+.bienvenida-texto strong {
+    color: var(--color-acento);
+    font-weight: bold;
+}
+
+/* --- Botones de Navegación (index.html) --- */
+.botones-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.boton-accion {
+    text-decoration: none;
+    padding: 15px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 5px rgba(0, 0, 0, 0.1);
+    min-width: 250px;
+    text-align: center;
+    color: white;
+}
+
+.boton-accion:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+}
+
+.inscripcion-btn {
+    background-color: var(--color-acento);
+}
+
+.examen-btn {
+    background-color: var(--color-secundario);
+}
+
+/* Botón de Home en otras páginas */
+.boton-home {
+    position: absolute;
+    top: 15px;
+    left: 20px;
+    background-color: var(--color-acento);
+    color: white;
+    padding: 8px 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.boton-home:hover {
+    background-color: #c0392b;
+}
+
+/* --- Estilos Específicos de Formularios --- */
+
+.form-title {
+    text-align: center;
+    font-size: 2em;
+    margin-bottom: 30px;
+    color: black;
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.examen-title {
+    font-size: 1.5em;
+    text-transform: uppercase;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: black;
+    font-size: 0.95em;
+}
+
+.form-group input:not([type="radio"]), 
+.form-group select, 
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid black; 
+    border-radius: 0; 
+    font-size: 1em;
+}
+
+/* Estilo para los grupos de preguntas (examen.html) */
+.question-group {
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+}
+
+.question-text {
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: black;
+}
+
+.radio-options {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-left: 10px;
+}
+
+.radio-item {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.radio-item label {
+    font-weight: normal;
+}
+
+/* Botones de Envío */
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    font-size: 1.1em;
+    font-weight: bold;
+    border-radius: 5px;
+    border: none;
+}
+
+.signup-btn {
+    background-color: #3b74e6; 
+    color: white;
+}
+
+.examen-submit-btn {
+    background-color: #f7f7f7;
+    color: black;
+    border: 1px solid black;
+    width: 150px; 
+    display: block;
+    margin: 20px auto 0;
+}
+
+/* Mensajes de Feedback */
+.mensaje-feedback {
+    margin-top: 25px;
+    padding: 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.mensaje-feedback.success {
+    background-color: rgba(46, 204, 113, 0.1);
+    color: var(--color-exito);
+    border: 1px solid var(--color-exito);
+}
+
+.mensaje-feedback.error {
+    background-color: rgba(231, 76, 60, 0.1);
+    color: var(--color-acento);
+    border: 1px solid var(--color-acento);
+}
+
+.mensaje-feedback.loading {
+    background-color: rgba(52, 152, 219, 0.1);
+    color: #3498db;
+    border: 1px solid #3498db;
+}
+
+/* --- Animaciones --- */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideInDown {
+    from { transform: translateY(-20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+/* Estilo para la imagen que quieres usar como BANNER/ENCABEZADO */
+.header-banner-img {
+    /* 🛑 CLAVE 1: Forzar el 100% del ancho disponible */
+    width: 30%; 
+    
+    /* 🛑 CLAVE 2: Asegurar que la altura se ajuste proporcionalmente */
+    height: auto; 
+    
+    /* Centrarla (si el contenedor es más grande) */
+    display: block;
+    margin: 0 auto;
+    
+    /* Puedes ajustar la altura máxima si la imagen es muy grande */
+    max-height: 150px; 
+    object-fit: cover; /* Asegura que cubra el espacio sin distorsionarse si se define max-height */
+}
+
+/* Modifica el contenedor (el cuadro azul) para quitar cualquier padding interno innecesario */
+.main-header {
+    /* Quita el padding vertical para que la imagen lo ocupe */
+    padding: 0; /* Lo cambias de 20px 0 a 0 */
+    background-color: var(--color-principal); 
+    color: var(--color-texto);
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    /* Altura mínima si solo contiene la imagen, ajusta según necesidad */
+    min-height: 100px; 
+}
